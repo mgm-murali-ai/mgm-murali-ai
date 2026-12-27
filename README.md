@@ -44,7 +44,7 @@
 
 ![aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode) 
 
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge) ![Flux CD](https://img.shields.io/badge/Flux_CD-5468FF?style=for-the-badge&logo=flux&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge) ![Artifactory](https://securityonline.info/jfrog-artifactory-vulnerabilities-patch-now-to-protect-your-software-supply-chain/)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge) ![Flux CD](https://img.shields.io/badge/Flux_CD-5468FF?style=for-the-badge&logo=flux&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge) ![Artifactory]([https://securityonline.info/jfrog-artifactory-vulnerabilities-patch-now-to-protect-your-software-supply-chain/](https://img.shields.io/badge/Artifactory-41BF47?style=for-the-badge&logo=jfrog&logoColor=white))
 
 ## 🏆 Highlights
 
