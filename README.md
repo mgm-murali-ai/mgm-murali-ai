@@ -14,7 +14,7 @@
 - 🎯 **16+ years** of industry experience in IT
 - ☁️ Building production-grade cloud platforms on **AWS, Azure and Kubernetes**
 - 🤖 Working with **Gen AI, Agentic AI, LLMs and ML**
-- 🛠️ Creating AI agents that help with Kubernetes troubleshooting and support
+- 🛠️ Developing AI agents that help with Kubernetes troubleshooting and support
 - ❤️ Passionate about automation and real-world AI solutions
 
 ## 🔭 Current Focus
