@@ -1,16 +1,103 @@
-## Hi there 👋
+# 👋 Hi, I'm Murali
 
-<!--
-**mgm-murali-ai/mgm-murali-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">🚀 Senior DevOps & Platform Engineer | Forward Deployed Engineer (FDE) | Gen AI & Agentic AI Engineer | AWS & Azure | SRE</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Developing production-ready AI applications</b><br>
+  and turning manual operations into secure, self-service, AI-assisted cloud platforms
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎯 **16+ years** of industry experience in IT
+- ☁️ Building production-grade cloud platforms on **AWS, Azure and Kubernetes**
+- 🤖 Working with **Gen AI, Agentic AI, LLMs and ML**
+- 🛠️ Creating AI agents that help with Kubernetes troubleshooting and support
+- ❤️ Passionate about automation and real-world AI solutions
+
+## 🔭 Current Focus
+
+- 🧠 Large Language Models (LLMs)
+- 🤖 AI agents and tool calling
+- 📚 Retrieval Augmented Generation (RAG)
+- 🔌 Model Context Protocol (MCP)
+- ☸️ Kubernetes and GitOps
+- 📈 Observability and SRE automation
+
+## 💻 Tech Stack
+
+**Languages**
+
+![py,bash](https://skillicons.dev/icons?i=py,bash)
+
+**AI**
+
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**Database**
+
+![postgres,dynamodb](https://skillicons.dev/icons?i=postgres,dynamodb)
+
+**Cloud & DevOps**
+
+![aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode) 
+
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge) ![Flux CD](https://img.shields.io/badge/Flux_CD-5468FF?style=for-the-badge&logo=flux&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge) ![Artifactory](<img width="200" height="60" alt="image" src="https://github.com/user-attachments/assets/0c025b1b-b69d-40a0-bebb-784f282f7f33" />
+)
+
+## 🏆 Highlights
+
+- 🏗️ **Platform architecture:** multi-cluster Amazon EKS platform across four environments, built with Terraform and Terraspace
+- 🔄 **GitOps:** Flux CD with drift detection and gated promotion using ADO pipelines and ADO Git
+- 🔐 **Zero-trust security:** removed static cloud credentials using IRSA and External Secrets Operator
+- 📈 **Observability:** multi-tenant Grafana LGTM stack for logs, metrics, traces and alerting
+- ⚡ **SRE automation:** 30+ manual workflows automated across ADO, SonarQube, JFrog Artifactory and Ansible Tower
+- ☸️ **Kubernetes at scale:** 10+ enterprise applications run as versioned Helm charts
+
+## 🚀 Featured Projects
+
+### 🤖 AI Support Assistant for Microsoft Teams
+
+- Answers support questions, grounded in source code and documentation
+- Claude Agent SDK, Azure Functions, Azure Service Bus
+
+### 🩺 Kubernetes Incident Investigation Agent
+
+- Reads logs, events and `kubectl` output to suggest a root cause and fix
+- Python, Gemini, Claude, 94 automated tests
+
+### 📚 [Naive RAG System Design](https://github.com/mgm-murali-ai/NAIVE-RAG-SYSTEM-DESIGN)
+
+- Question answering over documents
+- Sentence Transformers, hybrid search, Ollama, Streamlit
+
+### 📊 [Seaborn Streamlit App](https://github.com/mgm-murali-ai/SEABORN_STREAMLIT_APP)
+
+- 14 interactive data visualizations
+- Python, Seaborn, Streamlit
+
+## 📜 Certifications
+
+- ✅ AWS Certified Solutions Architect – Associate (SAA-C03)
+- ✅ Microsoft Certified: Azure Administrator Associate (AZ-104)
+
+## 🎯 Areas of Expertise
+
+✔ Forward Deployed Engineering · ✔ Platform Engineering · ✔ DevOps · ✔ SRE · ✔ Kubernetes · ✔ Infrastructure as Code · ✔ Gen AI · ✔ Agentic AI · ✔ RAG · ✔ Prompt Engineering · ✔ Cloud Deployment
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/g-murali-298a7b42b)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mgm-murali-ai)
+
+💬 Happy to discuss DevOps, platform engineering, AI agents and open-source collaboration.
+
+---
+
+<p align="center">
+  <i>"Automate the routine, so people can focus on what matters."</i>
+</p>
+
+<p align="center">⭐ Thanks for visiting my profile ⭐<br>Happy Coding 🚀</p>
