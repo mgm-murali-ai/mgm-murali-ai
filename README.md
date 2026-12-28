@@ -3,7 +3,7 @@
 <h3 align="center">🚀 Senior DevOps & Platform Engineer | Forward Deployed Engineer (FDE) | Gen AI & Agentic AI Engineer | AWS & Azure | SRE</h3>
 
 <p align="center">
-  <b>Developing production-ready AI applications</b><br>
+  <b>Developing production-ready and Enterprise grade AI applications</b><br>
   and turning manual operations into secure, self-service, AI-assisted cloud platforms
 </p>
 
