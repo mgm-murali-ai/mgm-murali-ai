@@ -34,7 +34,7 @@
 
 **AI**
 
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white)
 
 **Database**
 
@@ -42,9 +42,9 @@
 
 **Cloud & DevOps**
 
-![aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode) 
+![aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode](https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,jenkins,git,github,linux,nginx,grafana,prometheus,vscode)
 
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge) ![Flux CD](https://img.shields.io/badge/Flux_CD-5468FF?style=for-the-badge&logo=flux&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge) <img src="artifactory.jpg" height="28" alt="Artifactory">
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge) ![Flux CD](https://img.shields.io/badge/Flux_CD-5468FF?style=for-the-badge&logo=flux&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge) 
 
 ## 🧠 Generative AI & LLM
 
@@ -82,9 +82,20 @@
 - **Type:** Gen AI
 - Retrieval-augmented question answering over documents, using an LLM
 - Sentence Transformers, hybrid search, Ollama, Streamlit
-
 - Question answering over documents
 - Sentence Transformers, hybrid search, Ollama, Streamlit
+
+### 📈 [ST AI Data Viz Analytics Studio](https://github.com/mgm-murali-ai/ST-AI-DATA-VIZ-ANALYTICS-STUDIO)
+
+- **Type:** Gen AI + Data Visualization
+- Streamlit app with Matplotlib and Seaborn charts, a local LLM prompt page and company-based document Q&A (Naive RAG) with upload, delete and company filter
+- Python, Streamlit, Ollama, Sentence Transformers, hybrid search, SQLite
+
+### 🎛️ [GR Data Viz & AI Analytics Studio](https://github.com/mgm-murali-ai/GR-AI-DATA-VIZ-ANALYTICS-STUDIO)
+
+- **Type:** Gen AI + Data Visualization
+- Gradio app with Matplotlib and Seaborn charts, exploratory data analysis (EDA) with a local LLM, an Ollama prompt page and a Naive RAG assistant
+- Python, Gradio, pandas, Ollama, Naive RAG
 
 ### 📊 [Seaborn Streamlit App](https://github.com/mgm-murali-ai/SEABORN_STREAMLIT_APP)
 
@@ -108,6 +119,7 @@
 💬 Happy to discuss Generative AI, LLM applications, Agentic AI, RAG, DevOps, platform engineering and open-source collaboration.
 
 ---
+
 <p align="center">
   <i>"Automate the routine, so people can focus on what matters."</i>
 </p>
